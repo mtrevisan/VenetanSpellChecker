@@ -8126,10 +8126,10 @@ xgraméñis/T0N0-0	po:verb vt:indicative+present is:second is:singular st:xgrame
 xgramiñar/T0T1T2T3N0N1N2N4L1L2L3l1l2l3W1P0P1P2-0	po:verb vt:infinitive+simple
 xgramiñe/T0t0t1T2T3N0N2L0L2l0l2I5I7A0-0	po:verb vt:indicative+present is:third st:xgramiñar
 xgramíñis/T0N0-0	po:verb vt:indicative+present is:second is:singular st:xgramiñar
-gramolar/T0T1T2T3N0N1N2N4L1L2L3W1P0P1*0	po:verb vt:infinitive+simple
-gràmole/T0t0T2T3T7N0N2N7L0L2I5*0	po:verb vt:indicative+present is:third st:gramolar
-gramoƚar/T0T1T2T3l1l2l3w1P0P2*0	po:verb vt:infinitive+simple
-gràmoƚe/T0t1T2T3T7l0l2I7*0	po:verb vt:indicative+present is:third st:gramoƚar
+gramolar/T0T1T2T3N0N1N2N4L1L2L3W1P0P1-1*0	po:verb vt:infinitive+simple
+gràmole/T0t0T2T3T7N0N2N7L0L2I5-1*0	po:verb vt:indicative+present is:third st:gramolar
+gramoƚar/T0T1T2T3l1l2l3w1P0P2-1*0	po:verb vt:infinitive+simple
+gràmoƚe/T0t1T2T3T7l0l2I7-1*0	po:verb vt:indicative+present is:third st:gramoƚar
 granar/T0T1T2T3N0N1N2N4L1L2L3l1l2l3W1P0P1P2-1+0*0	po:verb vt:infinitive+simple
 grane/T0t0t1T2T3N0N2L0L2l0l2I5I7-1+0*0	po:verb vt:indicative+present is:third st:granar
 grànis/T0N0-1+0*0	po:verb vt:indicative+present is:second is:singular st:granar
@@ -27079,6 +27079,12 @@ inŧíscis/T0N0	po:verb vt:indicative+present is:second is:singular st:inŧiscar
 insiscar/T0T1T2T3N0N1N2N4L1L2L3l1l2l3W1P0P1P2	po:verb vt:infinitive+simple dp:in
 insisce/T0t0t1T2T3N0N2L0L2l0l2I5I7	po:verb vt:indicative+present is:third st:insiscar dp:in
 insíscis/T0N0	po:verb vt:indicative+present is:second is:singular st:insiscar dp:in
+inŧiskar/T0T1T2T3N0N1N2N4L1L2L3W1P0P1	po:verb vt:infinitive+simple dp:in
+inŧiske/T0t0T2T3N0N2L0L2I5	po:verb vt:indicative+present is:third st:inŧiskar dp:in
+inŧískis/T0N0	po:verb vt:indicative+present is:second is:singular st:inŧiskar dp:in
+insiskar/T0T1T2T3N0N1N2N4L1L2L3l1l2l3W1P0P1P2	po:verb vt:infinitive+simple dp:in
+insiske/T0t0t1T2T3N0N2L0L2l0l2I5I7	po:verb vt:indicative+present is:third st:insiskar dp:in
+insískis/T0N0	po:verb vt:indicative+present is:second is:singular st:insiskar dp:in
 inŧixar/T0T1T2T3N0N1N2N4L1L2L3W1P0P1	po:verb vt:infinitive+simple dp:in
 inŧixe/T0t0T2T3N0N2L0L2I5	po:verb vt:indicative+present is:third st:inŧixiar dp:in
 inŧíxis/T0N0	po:verb vt:indicative+present is:second is:singular st:inŧixiar dp:in
@@ -42471,8 +42477,8 @@ pretaŧo/M2A0@1	po:adjective_qualificative st:prète ds:aŧo
 primato/M2A0	po:noun
 pròxa/F2	po:noun is:femenine
 ranòjo/M2A0V0	po:noun st:ranòco
-rasa/F2e2	po:noun is:femenine
-raŧa/F2e2	po:noun is:femenine
+rasa/F2e2i0	po:noun is:femenine
+raŧa/F2e2i0	po:noun is:femenine
 raxo/M2A0e0	po:adjective_qualificative
 realtade/X1+0	po:noun is:femenine
 regata/F2Vs	po:noun is:femenine
@@ -72503,7 +72509,7 @@ ojèra/F2	po:noun is:femenine st:òjo
 oɉèra/F2	po:noun is:femenine st:òɉo
 oñidun/M0M2F0F3B1Bu	po:quantifier_distributive pa:òñi pa:un
 orđariòl/M0M2B1	po:noun
-orlòjo/M2B1V0	po:noun
+orlòjo/M2B1V0	po:noun st:relòjo
 orxariòl/M0M2B1	po:noun
 orxariòƚo/M2	po:noun
 órnaxo/M2A0	po:noun
@@ -75074,6 +75080,13 @@ koƚòn/M0M2F0F3	po:noun
 providente/X0A0Vr	po:noun is:neuter
 danpòi/'9	po:adverb
 danpòi/'9	po:preposition
+spusoxo/M2F0F3A0	po:adjective_qualificative ds:oxo
+spuŧoxo/M2F0F3A0	po:adjective_qualificative ds:oxo
+popà	po:noun
+arlòjo/M2B1V0	po:noun st:relòjo
+védüo/M2F0F3A0	po:noun st:véovo
+índexe/M2A0	po:noun
+inalfabeta/X0	po:adjective_qualificative is:neuter dp:in
 / Zancanaro, Walter. Dizionario di Incino d’Arsiè. Incino d’Arsiè; 2012.
 bagoleta/F2V0	po:noun is:femenine st:bàgola ds:eto
 baramina/F2	po:noun is:femenine
@@ -76949,7 +76962,6 @@ iveƚò	po:adverb is:apheresis st:liveƚò
 iveƚòga	po:adverb is:apheresis st:liveƚòga
 ixèrta/F2	po:noun is:femenine
 ixèrtola/F2V0	po:noun is:femenine
-índexe/M2A0	po:noun
 íper	po:prefix
 ítal/M0M2B1V0	po:adjective_qualificative
 íxol/M0M2B1V0	po:noun
@@ -78826,7 +78838,6 @@ pontexadura/F2d0e2*0	po:noun is:femenine
 ponton/M1M2B1Bu*0	po:noun
 ponxadura/F2d0e2*0^6^1	po:noun is:femenine
 ponxidura/F2d0e2*0^6^1	po:noun is:femenine
-popà	po:noun
 poregrama/F2oT	po:adjective_qualificative is:femenine pa:pòre pa:grama
 poregramasa/F2oT	po:noun is:femenine pa:pòre pa:gramasa st:poregrama ds:aŧo
 poregramaso/M2A0oT	po:noun pa:pòre pa:gramaso st:poregramo ds:aŧo
@@ -81151,14 +81162,16 @@ xguindia/F2	po:noun is:femenine
 / Montagner Anguiano, Eduardo. Ancora fon ora. Chipilo (Mexico); 2010.
 
 
-/ 60/274 - 2010
+sost.:védovo,védoo,védüo,véovo
+sost.:relòjo,orlòjo,arlòjo
+/ 70/274 - 2010
 / .ƚ-ƚ > .ƚ-l par ^ƚ[^ƚ/\t]+ƚ[eo]/
 / nodaro. Treviso, IMG_20210309_112945.
 / http://vev.ovi.cnr.it/lexicad/lemmario (20261006 - 8470? bertìgnolo(baretina) camastela(mastèla) coriedo cùgoli ebeada drusiana festare(fèsta) gàfaro ganzara ganzega garóntol gasmullo gégomo ghipur giagrega(gilè) gornissagorn(gorna) gramin guazaron guzzar frasio impiar invespar lisbonina loch maganzese maona mèola osana pasquarosa(paskua) passèlego pepalessa(pèpa) pesàntola petemelebone(petar) pòina refogolar(fogo) rendento sampierota santacrose santelmo saponaria sarza scagaìta(kagar) (skagaita, xguaraguaita, xguaita) scaranzia scariòt scaula scovadìe sorvo spagno spiàntano/spiantan stanforte tarabusèa(tarabuxo) tareta vacazùnzoli(vaka) venarelo(vèner) zabagion|đ zangarin zanzarela|ŧ zarcegna|ŧŧ zolagio|ŧ/zolar/zolo/zulagia(đòl)
 / apostrophe: ’; interrogative: -; en–dash: –; figure dash: ‒
 / search for ([gmst]?e|[kv]é|sié|no|f[àéú])-nde(ne) xe, ende/nd’/dé, no ’ndene
 / ge[sx]ería ŧé[đŧ]ol be[đŧ]aròl bol[đŧ]a bu[đŧ]arosa in[đŧ]eregar (kon|in)[đŧ]eñar kave[đŧ]aña ka[đŧ]a ka[đŧ]òto koda[đŧ]i[ln] kon[đŧ]a korpa[đŧ]udo pi[đŧ]al p[ou][ln][đŧ]in sopo[đŧ]ar trò[đŧ]a vàn[đŧ]ega [đŧ]anpèla [đŧ]an[đŧ]ador [đŧ]an[đŧ]ar [đŧ]an[đŧ]arèla [đŧ]ir [đŧ]on [đŧ]àina [đŧ]à[đŧ]era [đŧ]èso
-/ -ar (1): 9065 (77.7%), -er (2): 94 (0.8%), '-er (3, accents): 1232 (10.6%), -ir/is (4, T4): 1008 (8.6%), -ir (5): 271 (2.3%), tot: 11670
+/ -ar (1): 9067 (77.7%), -er (2): 94 (0.8%), '-er (3, accents): 1232 (10.6%), -ir/is (4, T4): 1008 (8.6%), -ir (5): 271 (2.3%), tot: 11672
 / 16191220 ago da lanzan
 / Baffo, Giorgio. “[Raccolta universale delle opere di Giorgio Baffo veneto — Tomo III](https://archive.org/details/Raccolta_universale_delle_opere_di_Giorgio_Baffo_Tomo_3)”. Venezia; 1789.
 / anke: <j>, <x>
