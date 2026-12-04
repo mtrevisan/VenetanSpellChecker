@@ -1374,6 +1374,7 @@ define(function(){return [7, "radix", "prefix", "conjugation", "stressIdx", "str
 "cink",			"in",			1,	1,	"a",	"1855",			"(belumat)",
 "cink",			"s",			1,	1,	"a",	"1775",			"Spontar, guastar la ponta de na pena.",
 "cinp",			"",			1,	1,	"a",	"1900",			"(veronexe) Béver.",
+"cip",			"s",			1,	1,	"a",	"2010",			"(cipileño) Scupar.",
 "cipeg",			"",			1,	1,	"a",	"",				"Mastegar, biasikar.",
 "cisc",			"in",			1,	1,	"a",	"1894",			"Provokar.",
 "co",				"des",		1,	1,	"g",	"2012",			"(arsedexe) Kavar un còdo.",
